@@ -1,0 +1,80 @@
+---
+title: Consolidation of SA data
+description: Overview of biodiversity datasets published from, and about, South Africa on GBIF.
+permalink: /consolidation-of-sa-data
+background: assets/images/12 Apostles_Russel Galt-resize.jpg
+height: 50vh
+composition:
+  - type: heroBox
+  - type: fullWidthHtml
+---
+<!--
+  South African GBIF dataset overview.
+  Ported from the standalone sa-gbif project (based on GBIF Norway's dataset-overview-table,
+  Apache License 2.0). The page logic and styles live in /assets/dataset-overview/.
+  All data is loaded live from the GBIF API when the page opens.
+-->
+<link rel="stylesheet" href="{{ '/assets/dataset-overview/styles.css' | relative_url }}">
+
+<div id="dataset-overview" class="dov">
+  <header class="dov-header">
+    <h1 class="dov-title">
+      <svg class="dov-flag" viewBox="0 0 90 60" role="img" aria-label="Flag of South Africa">
+        <rect width="90" height="30" fill="#E03C31"/>
+        <rect y="30" width="90" height="30" fill="#001489"/>
+        <path d="M0,0 L30,30 H90 M0,60 L30,30" fill="none" stroke="#fff" stroke-width="20"/>
+        <path d="M0,0 L30,30 H90 M0,60 L30,30" fill="none" stroke="#007749" stroke-width="12"/>
+        <polygon points="0,6 24,30 0,54" fill="#FFB81C"/>
+        <polygon points="0,12.5 17,30 0,47.5" fill="#000"/>
+      </svg>
+      <span data-bind="heading">Datasets</span>
+    </h1>
+    <p class="dov-intro" data-bind="intro"></p>
+  </header>
+
+  <nav class="dov-tabs" role="tablist" aria-label="Dataset scope">
+    <button role="tab" data-mode="published" aria-selected="true">Published from <span data-bind="countryName"></span></button>
+    <button role="tab" data-mode="about" aria-selected="false">Data about <span data-bind="countryName"></span></button>
+  </nav>
+
+  <section class="dov-stats" aria-live="polite" data-bind="stats"></section>
+
+  <div class="dov-status" role="status" data-bind="status" hidden></div>
+
+  <section class="dov-controls">
+    <div class="dov-filters" data-bind="filters"></div>
+    <div class="dov-actions">
+      <label class="dov-check"><input type="checkbox" data-bind="outsideOnly"> <span data-bind="outsideLabel">Outside node IPT only</span></label>
+      <div class="dov-segmented" role="group" aria-label="View">
+        <button data-view="table" class="is-active">Table</button>
+        <button data-view="summary">Summary</button>
+      </div>
+      <button class="dov-btn" data-bind="reset">Clear filters</button>
+      <button class="dov-btn" data-bind="export">Download CSV</button>
+    </div>
+  </section>
+
+  <div class="dov-table-wrap">
+    <!-- Upper-case TABLE on purpose: the theme's base layout rewrites every lower-case
+         table opening tag to add class="table", which would drop the dov-table class. -->
+    <TABLE class="dov-table" data-bind="table">
+      <thead></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <footer class="dov-footer">
+    <span data-bind="source"></span>
+    Data from the <a href="https://www.gbif.org/developer/summary" target="_blank" rel="noopener">GBIF API</a>.
+  </footer>
+</div>
+
+<script>
+  window.DATASET_OVERVIEW_CONFIG = {
+    country: 'ZA',
+    countryName: 'South Africa',
+    nodeIptInstallationKey: '5a18cf7d-c259-47a4-a3ab-5c3a4024bd2e', // SANBI-GBIF IPT
+    nodeIptLabel: 'SANBI-GBIF IPT'
+  };
+</script>
+<script src="{{ '/assets/dataset-overview/app.js' | relative_url }}"></script>
