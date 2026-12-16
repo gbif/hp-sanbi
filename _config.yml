@@ -51,6 +51,14 @@ siteMeasurements:
   GA_ID: "G-XXXXXXXX" # Your Google analytics ID. Sometimes they start with UA-XXXXX-X other times with G-XXXXXXXX depending on how you set it up
   termsVersion: "2021-07-06" # A version number for your terms. If you change this, then the users will see the popup again asking them to confirm/reject anew.
 
+# Site-wide visit and click statistics with GoatCounter (no cookies, no personal data), shown at
+# https://sanbigbif.goatcounter.com. Loaded by _includes/bodyTop.html; see assets/js/site-analytics.js.
+goatcounter:
+  code: sanbigbif   # the GoatCounter site code; remove this line to turn statistics off
+  hosts:            # only visits to these hostnames are counted, so staging and local copies are not
+    - www.sanbi-gbif.org
+    - sanbi-gbif.org
+
 algae:
   rootLang: en
   latestPostLimit: 24

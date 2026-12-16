@@ -586,6 +586,14 @@
   // ---------------------------------------------------------------------------
   // Events
   // ---------------------------------------------------------------------------
+
+  // Count use of the page's controls in the host site's analytics, if it has any
+  // (window.siteTrack comes from the SANBI site's assets/js/site-analytics.js).
+  function track(name) {
+    if (window.siteTrack) window.siteTrack('dataset-overview-' + name);
+  }
+  var searchTracked = false;
+
   root.addEventListener('click', function (e) {
     var t = e.target.closest('button, a, th');
     if (!t || !root.contains(t)) return;
@@ -593,6 +601,7 @@
     if (t.hasAttribute('data-tile')) {
       var tile = t.getAttribute('data-tile');
       var was = t.classList.contains('is-active');
+      track('tile-' + tile);
       if (tile === 'datasets') {
         state.filters = {}; state.search = ''; state.outsideOnly = false; state.nodeOnly = false;
         state.recordsTile = false; state.view = 'table';
@@ -613,6 +622,7 @@
       if (wrap && wrap.scrollIntoView) wrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
     } else if (t.hasAttribute('data-mode')) {
       state.mode = t.getAttribute('data-mode');
+      track('tab-' + state.mode);
       state.filters = {};
       var url = new URL(window.location.href);
       url.searchParams.set('mode', state.mode);
@@ -622,31 +632,45 @@
       render();
     } else if (t.hasAttribute('data-view')) {
       state.view = t.getAttribute('data-view');
+      track('view-' + state.view);
       render();
     } else if (t.hasAttribute('data-sort')) {
       var key = state.view === 'summary' ? 'summary' : state.mode;
       var id = t.getAttribute('data-sort');
+      track('sort-' + id);
       var cur = state.sort[key];
       state.sort[key] = { id: id, dir: cur.id === id ? -cur.dir : (t.classList.contains('num') ? -1 : 1) };
       render();
     } else if (t.getAttribute('data-bind') === 'reset') {
+      track('clear-filters');
       state.filters = {}; state.search = ''; state.outsideOnly = false; state.nodeOnly = false; state.recordsTile = false;
       $('outsideOnly').checked = false;
       render();
     } else if (t.getAttribute('data-bind') === 'export') {
+      track('download-csv-' + state.mode + (state.view === 'summary' ? '-summary' : ''));
       exportCsv();
     }
   });
 
   root.addEventListener('input', function (e) {
     var f = e.target.getAttribute('data-filter');
-    if (f === '__search') { state.search = e.target.value; render(); }
+    if (f === '__search') {
+      // Count that the search box was used once per page view, not every keystroke.
+      if (!searchTracked) { searchTracked = true; track('search'); }
+      state.search = e.target.value; render();
+    }
   });
 
   root.addEventListener('change', function (e) {
     var f = e.target.getAttribute('data-filter');
-    if (f && f !== '__search') { state.filters[f] = e.target.value; render(); }
-    if (e.target === $('outsideOnly')) { state.outsideOnly = e.target.checked; if (state.outsideOnly) state.nodeOnly = false; render(); }
+    if (f && f !== '__search') {
+      if (e.target.value) track('filter-' + f);
+      state.filters[f] = e.target.value; render();
+    }
+    if (e.target === $('outsideOnly')) {
+      if (e.target.checked) track('outside-node-ipt-only');
+      state.outsideOnly = e.target.checked; if (state.outsideOnly) state.nodeOnly = false; render();
+    }
   });
 
   if (window.ResizeObserver) new ResizeObserver(postHeight).observe(root);
