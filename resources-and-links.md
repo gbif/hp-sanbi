@@ -6,6 +6,7 @@ toc: true
 ---
 ## Science-Policy Resources
 * [G20 Research and Innovation Working Group, Mpumalanga report: Global collaboration supporting museums and natural history collections.](https://zenodo.org/records/22304318)
+* [G20 Research and Innovation Working Group, Mpumalanga report and roadmap: Global collaboration supporting museums and natural history collections](https://zenodo.org/records/25481121)
 * [G20 Research and Innovation Working Group, Mpumalanga Roadmap: Considerations (or Principles) for Global Natural History Collections Roadmap](https://zenodo.org/records/22280956)
 
 ## Strategy Documents
