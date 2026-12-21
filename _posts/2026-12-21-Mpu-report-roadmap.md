@@ -15,7 +15,7 @@ klass: hide-report-header-image
        style="width: 50%; max-width: 400px; height: auto;">
 </div>
 
-**New G20 publication: Mpumalanga Report and Roadmap advances global collaboration in natural history collections**
+**New G20 consolidated publication: Mpumalanga Report and Roadmap advances global collaboration in natural history collections**
 
 **A new publication emerging from South Africa's 2025 G20 Presidency provides a framework for strengthening international collaboration and recognising natural history collections as critical global scientific infrastructure.**
 
