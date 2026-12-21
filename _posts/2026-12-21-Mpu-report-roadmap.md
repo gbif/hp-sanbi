@@ -1,9 +1,15 @@
 ---
 title: Mpumalanga report and roadmap - Global collaboration supporting museums and natural history collections
+
 # categories: jekyll update
-background: /assets/images/CoverImage3_red.jpg  
-ratio: 25
+
 ---
+
+<div style="text-align: center; margin: 25px 0;">
+  <img src="/assets/images/CoverImage.jpg"
+       alt="Mpumalanga Report and Roadmap cover"
+       style="width: 60%; max-width: 500px; height: auto;">
+</div>
 
 **New G20 publication: Mpumalanga Report and Roadmap advances global collaboration in natural history collections**
 
