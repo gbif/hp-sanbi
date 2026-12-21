@@ -1,6 +1,6 @@
 ---
 title: Mpumalanga report and roadmap - Global collaboration supporting museums and natural history collections
-thumbnail: /assets/images/CoverImage.jpg
+background: /assets/images/CoverImage.jpg
 # categories: jekyll update
 
 ---
