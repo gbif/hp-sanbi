@@ -1,10 +1,10 @@
 ---
 title: Mpumalanga report and roadmap-Global collaboration supporting museums and natural history collections
 # categories: jekyll update
-background: /assets/images/Dragonfly.jpg
+background: /assets/images/CoverImage.jpg
 ---
 
-**New G20 publication: Mpumalanga Report and Roadmap advances global collaboration on natural history collection**
+**New G20 publication: Mpumalanga Report and Roadmap advances global collaboration in museums and natural history collections**
 
 **A new publication emerging from South Africa's 2025 G20 Presidency provides a framework for strengthening international collaboration and recognising natural history collections as critical global scientific infrastructure.**
 
