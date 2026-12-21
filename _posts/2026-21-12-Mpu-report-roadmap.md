@@ -1,5 +1,5 @@
 ---
-title: New G20 publication
+title: Mpumalanga report and roadmap-Global collaboration supporting museums and natural history collections
 # categories: jekyll update
 background: /assets/images/G20report2.2.jpg
 ---
@@ -46,5 +46,5 @@ This consolidated report and roadmap provides an important contribution to ongoi
 
 **Recommended citation:**
 
-Parker-Allie, F. & Miller, J. 2026. *Mpumalanga report and roadmap: Global collaboration supporting museums and natural history collections.* Report and roadmap prepared in affiliation with the South African National Biodiversity Institute (SANBI) and the Global Biodiversity Information Facility (GBIF), as part of the G20 Research and Innovation Working Group. SANBI, Pretoria, South Africa.
+Parker-Allie, F. & Miller, J. 2026. Mpumalanga report and roadmap: Global collaboration supporting museums and natural history collections. Report and roadmap prepared in affiliation with the South African National Biodiversity Institute (SANBI) and the Global Biodiversity Information Facility (GBIF), as part of the G20 Research and Innovation Working Group. SANBI, Pretoria, South Africa.
 
