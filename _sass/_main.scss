@@ -27,3 +27,7 @@ $navbar-item-img-max-height: 2.5em;
   padding-bottom: 1.5em;
   padding-top: 1.5em;
 }
+/* Hide the header image on the Mpumalanga report only */
+.postHeader.hide-report-header-image .feature-img {
+  display: none;
+}
