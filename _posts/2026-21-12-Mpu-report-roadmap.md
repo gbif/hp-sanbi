@@ -1,10 +1,10 @@
 ---
-title: Mpumalanga report and roadmap:Global collaboration supporting museums and natural history collections.
-date:   2026-12-21
+title: New G20 publication
 # categories: jekyll update
 background: /assets/images/G20report2.2.jpg
 ---
-**New G20 publication: Mpumalanga Report and Roadmap advances global collaboration on natural history collections**
+
+**New G20 publication: Mpumalanga Report and Roadmap advances global collaboration on natural history collection**
 
 **A new publication emerging from South Africa's 2025 G20 Presidency provides a framework for strengthening international collaboration and recognising natural history collections as critical global scientific infrastructure.**
 
