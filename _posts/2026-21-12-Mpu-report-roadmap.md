@@ -2,7 +2,7 @@
 title: Mpumalanga report and roadmap:Global collaboration supporting museums and natural history collections.
 date:   2026-12-21
 # categories: jekyll update
-background: /assets/images/Dragonfly.jpg
+background: /assets/images/G20report2.2.jpg
 ---
 **New G20 publication: Mpumalanga Report and Roadmap advances global collaboration on natural history collections**
 
@@ -17,7 +17,7 @@ the University of Mpumalanga in Mbombela, South Africa. Convened under Priority 
 The discussions highlighted the critical role of natural history collections in documenting biodiversity, supporting scientific discovery
 and informing responses to global challenges, including biodiversity loss and climate change. They also explored how digitisation, biodiversity informatics, emerging technologies and international partnerships can unlock the scientific and societal value of these collections.
 
-A key outcome of the process was the Mpumalanga Roadmap for Advancing Global Collaboration in Natural History Collections, structured around four strategic focus areas:
+A key outcome of the process was the **Mpumalanga Roadmap for Advancing Global Collaboration in Natural History Collections,** structured around four strategic focus areas:
 1.	Mutually beneficial collaboration.
 2.	Optimising the human knowledge embedded in natural history collections.
 3.	Infrastructure improvements and integrations.
@@ -28,17 +28,23 @@ The roadmap outlines a phased approach to advancing collaboration, from establis
 The Mpumalanga Roadmap was subsequently recognised in the 2025 G20 Research and Innovation Working Group outcomes and included in the Tshwane Package.
 This consolidated report and roadmap provides an important contribution to ongoing international dialogue on natural history collections, biodiversity information and research infrastructure. It also offers a foundation for continued collaboration to address capacity and infrastructure inequalities and strengthen the participation and visibility of institutions across the Global South.
 
-Publication details
-•	Title: Mpumalanga Report and Roadmap: Global Collaboration Supporting Museums and Natural History Collections
-•	Authors: Fatima Parker-Allie (SANBI) and Joe Miller (GBIF)
-•	Year: 2026
-•	Publisher: South African National Biodiversity Institute (SANBI)
-•	ISBN: 978-1-0653822-1-8
+**Publication details**
+
+•	**Title:** Mpumalanga Report and Roadmap: Global Collaboration Supporting Museums and Natural History Collections
+
+•	**Authors:** Fatima Parker-Allie (SANBI) and Joe Miller (GBIF)
+
+•	**Year:** 2026
+
+•	**Publisher:** South African National Biodiversity Institute (SANBI)
+
+•	**ISBN:** 978-1-0653822-1-8
 
 [Access the full publication via Zenodo](https://zenodo.org/records/25481121)
 
-DOI: https://doi.org/10.5281/zenodo.25481121
+**DOI: https://doi.org/10.5281/zenodo.25481121**
 
-Recommended citation:
-Parker-Allie, F. & Miller, J. 2026. Mpumalanga report and roadmap: Global collaboration supporting museums and natural history collections. Report and roadmap prepared in affiliation with the South African National Biodiversity Institute (SANBI) and the Global Biodiversity Information Facility (GBIF), as part of the G20 Research and Innovation Working Group. SANBI, Pretoria, South Africa.
+**Recommended citation:**
+
+Parker-Allie, F. & Miller, J. 2026. *Mpumalanga report and roadmap: Global collaboration supporting museums and natural history collections.* Report and roadmap prepared in affiliation with the South African National Biodiversity Institute (SANBI) and the Global Biodiversity Information Facility (GBIF), as part of the G20 Research and Innovation Working Group. SANBI, Pretoria, South Africa.
 
