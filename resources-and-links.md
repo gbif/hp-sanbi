@@ -3,6 +3,10 @@ title: Resources and useful links
 background: assets/images/Protea3.jpg
 height: 70vh
 toc: true
+cta:
+  - text: Featured publication-2026
+    href: https://zenodo.org/records/25481121
+    isPrimary: true
 ---
 # Science-Policy Resources
 
