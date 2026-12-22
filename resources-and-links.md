@@ -3,14 +3,20 @@ title: Resources and useful links
 background: assets/images/Protea3.jpg
 height: 70vh
 toc: true
-cta:
-  - text: Featured publication-2026
-    href: https://zenodo.org/records/25481121
-    isPrimary: true
 ---
 # Science-Policy Resources
 
-<button type="button" style="color: green;">Featured publication-2026</button>
+<button style="
+    background-color: #0078D4;
+    color: green;
+    font-size: 26px;
+    font-weight: bold;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;">
+    Featured publication - 2026
+</button>
 
 > **New G20 consolidated publication: Mpumalanga Report and Roadmap advances global collaboration in natural history collections**
 > 
