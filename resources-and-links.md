@@ -6,15 +6,15 @@ toc: true
 ---
 ## Science-Policy Resources
 
-## **Featured publication · 2026**
+# **Featured publication · 2026**
 
-> ## **New G20 consolidated publication: Mpumalanga Report and Roadmap advances global collaboration in natural history collections**
+> **New G20 consolidated publication: Mpumalanga Report and Roadmap advances global collaboration in natural history collections**
 > 
-> The consolidated 2026 publication documenting the G20 seminar and workshop outcomes and presenting the roadmap for strengthening global collaboration on natural history collections. 
+> The 2026 publication documenting the G20 seminar and workshop outcomes and presenting the roadmap for strengthening global collaboration on natural history collections. 
 
-## [**Read the report and roadmap**](https://zenodo.org/records/25481121)
+# [**Read the publication here**](https://zenodo.org/records/25481121)
 
-## Related G20 background documents
+# Related G20 background documents
 
 [G20 Research and Innovation Working Group, Mpumalanga report: Global collaboration supporting museums and natural history collections.](https://zenodo.org/records/22304318)
 
