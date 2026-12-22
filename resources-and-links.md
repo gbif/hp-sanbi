@@ -12,7 +12,7 @@ toc: true
 > 
 > The consolidated 2026 publication documenting the G20 seminar and workshop outcomes and presenting the roadmap for strengthening global collaboration on natural history collections.
 
-[Read the report and roadmap](https://zenodo.org/records/25481121)
+**[Read the report and roadmap](https://zenodo.org/records/25481121)**
 
 ## Related G20 background documents
 
