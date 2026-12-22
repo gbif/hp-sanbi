@@ -15,7 +15,7 @@ toc: true
     border: none;
     border-radius: 8px;
     cursor: pointer;">
-    Featured publication-2026
+    Featured Publication - 2026
 </button>
 
 > **New G20 consolidated publication: Mpumalanga Report and Roadmap advances global collaboration in natural history collections**
