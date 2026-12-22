@@ -6,6 +6,7 @@ toc: true
 ---
 # Science-Policy Resources
 
+
 **Featured publication · 2026**
 
 > **New G20 consolidated publication: Mpumalanga Report and Roadmap advances global collaboration in natural history collections**
