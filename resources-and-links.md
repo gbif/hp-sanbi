@@ -8,7 +8,7 @@ toc: true
 
 button style="
     background-color: #0078D4;
-    color: white;
+    color: black;
     font-size: 20px;
     font-weight: bold;
     padding: 15px 30px;
