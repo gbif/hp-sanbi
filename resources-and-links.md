@@ -14,8 +14,7 @@ toc: true
 
  [**Read the publication here**](https://zenodo.org/records/25481121)
 
-**Related G20 background documents**
-
+## Related G20 background documents
 [G20 Research and Innovation Working Group, Mpumalanga report: Global collaboration supporting museums and natural history collections.](https://zenodo.org/records/22304318)
 
 [G20 Research and Innovation Working Group, Mpumalanga Roadmap: Considerations (or Principles) for Global Natural History Collections Roadmap](https://zenodo.org/records/22280956)
