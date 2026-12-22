@@ -8,11 +8,9 @@ toc: true
 
 ## Featured publication · 2026
 
-**Mpumalanga Report and Roadmap: Global Collaboration Supporting Museums and Natural History Collections**
-
-The consolidated 2026 publication documenting the G20 seminar and workshop outcomes and presenting the roadmap for strengthening global collaboration on natural history collections.
-
-[**G20 Research and Innovation Working Group, Mpumalanga report and roadmap: Global collaboration supporting museums and natural history collections**](https://zenodo.org/records/25481121)
+> **Mpumalanga Report and Roadmap: Global Collaboration Supporting Museums and Natural History Collections**
+> 
+> The consolidated 2026 publication documenting the G20 seminar and workshop outcomes and presenting the roadmap for strengthening global collaboration on natural history collections.
 
 [Read the report and roadmap](https://zenodo.org/records/25481121)
 
