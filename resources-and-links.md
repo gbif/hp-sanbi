@@ -10,17 +10,17 @@ toc: true
 
 **Mpumalanga Report and Roadmap: Global Collaboration Supporting Museums and Natural History Collections**
 
-**The consolidated 2026 publication documenting the G20 seminar and workshop outcomes and presenting the roadmap for strengthening global collaboration on natural history collections.**
-
-[Read the report and roadmap](https://zenodo.org/records/25481121)
-
+The consolidated 2026 publication documenting the G20 seminar and workshop outcomes and presenting the roadmap for strengthening global collaboration on natural history collections.
 
 [**G20 Research and Innovation Working Group, Mpumalanga report and roadmap: Global collaboration supporting museums and natural history collections**](https://zenodo.org/records/25481121)
 
-## Related G20 background document
-* [G20 Research and Innovation Working Group, Mpumalanga report: Global collaboration supporting museums and natural history collections.](https://zenodo.org/records/22304318)
+[Read the report and roadmap](https://zenodo.org/records/25481121)
 
-* [G20 Research and Innovation Working Group, Mpumalanga Roadmap: Considerations (or Principles) for Global Natural History Collections Roadmap](https://zenodo.org/records/22280956)
+## Related G20 background documents
+
+[G20 Research and Innovation Working Group, Mpumalanga report: Global collaboration supporting museums and natural history collections.](https://zenodo.org/records/22304318)
+
+[G20 Research and Innovation Working Group, Mpumalanga Roadmap: Considerations (or Principles) for Global Natural History Collections Roadmap](https://zenodo.org/records/22280956)
 
 ## Strategy Documents
 * [GBIF Strategic Plan 2017-2021](https://assets.ctfassets.net/uo17ejk9rkwj/3UnrwAF9tC8siA644COw8W/5c0a0068364b0b632c1bf20ad2954a4b/GBIF-strategic-plan-2017-2021.pdf)
