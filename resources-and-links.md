@@ -6,7 +6,7 @@ toc: true
 ---
 ## Science-Policy Resources
 
-## Featured publication · 2026
+## **Featured publication · 2026**
 
 > ## **Mpumalanga Report and Roadmap: Global Collaboration Supporting Museums and Natural History Collections**
 > 
