@@ -7,15 +7,15 @@ toc: true
 # Science-Policy Resources
 
 button style="
-    background-color: #0078D4;
-    color: black;
+    background-color: #28A745;
+    color: white;
     font-size: 20px;
     font-weight: bold;
-    padding: 15px 30px;
+    padding: 12px 25px;
     border: none;
     border-radius: 8px;
     cursor: pointer;">
-   Featured publication -2026
+    Featured publication-2026
 </button>
 
 > **New G20 consolidated publication: Mpumalanga Report and Roadmap advances global collaboration in natural history collections**
