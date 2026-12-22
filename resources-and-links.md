@@ -12,9 +12,9 @@ toc: true
 > 
 > The 2026 publication documenting the G20 seminar and workshop outcomes and presenting the roadmap for strengthening global collaboration on natural history collections. 
 
-# [**Read the publication here**](https://zenodo.org/records/25481121)
+ [**Read the publication here**](https://zenodo.org/records/25481121)
 
-# Related G20 background documents
+Related G20 background documents
 
 [G20 Research and Innovation Working Group, Mpumalanga report: Global collaboration supporting museums and natural history collections.](https://zenodo.org/records/22304318)
 
