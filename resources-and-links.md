@@ -4,9 +4,9 @@ background: assets/images/Protea3.jpg
 height: 70vh
 toc: true
 ---
-## Science-Policy Resources
+# Science-Policy Resources
 
-# **Featured publication · 2026**
+**Featured publication · 2026**
 
 > **New G20 consolidated publication: Mpumalanga Report and Roadmap advances global collaboration in natural history collections**
 > 
@@ -14,7 +14,7 @@ toc: true
 
  [**Read the publication here**](https://zenodo.org/records/25481121)
 
-Related G20 background documents
+**Related G20 background documents**
 
 [G20 Research and Innovation Working Group, Mpumalanga report: Global collaboration supporting museums and natural history collections.](https://zenodo.org/records/22304318)
 
