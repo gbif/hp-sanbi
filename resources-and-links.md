@@ -7,7 +7,7 @@ toc: true
 # Science-Policy Resources
 
 <button style="
-    background-color: #90EE90;
+    background-color: #70b276;
     color: white;
     font-size: 20px;
     font-weight: bold;
