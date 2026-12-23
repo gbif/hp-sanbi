@@ -1,0 +1,13 @@
+{% comment %}
+  Renders the page body as-is, full width, without the theme's prose wrapper.
+  The theme's pageMarkdown block puts content in a narrow .article/.content column and
+  rewrites every <table> tag, which breaks embedded apps such as the dataset overview.
+  Use it from a page's front matter:
+    composition:
+      - type: heroBox
+      - type: fullWidthHtml
+{% endcomment %}
+{% assign html = include.html | default: content %}
+<section class="full-width-html" style="padding: 24px 0 48px">
+  {{ html }}
+</section>

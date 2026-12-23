@@ -1,0 +1,14 @@
+{% comment %}
+  Replaces the GBIF theme's empty bodyTop.html, which the theme renders at the top of <body> on every page.
+  Adds site-wide GoatCounter analytics; see assets/js/site-analytics.js for what is counted.
+  Settings are under `goatcounter` in _config.yml. Statistics: https://sanbigbif.goatcounter.com
+{% endcomment %}
+{% if site.goatcounter.code %}
+<script>
+  window.SITE_ANALYTICS = {
+    endpoint: 'https://{{ site.goatcounter.code }}.goatcounter.com/count',
+    hosts: {{ site.goatcounter.hosts | jsonify }}
+  };
+</script>
+<script src="{{ '/assets/js/site-analytics.js' | relative_url }}?v={{ site.time | date:'%s' }}" defer></script>
+{% endif %}
